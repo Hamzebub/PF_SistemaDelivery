@@ -32,6 +32,9 @@ public class FrmPedidoCRUD extends javax.swing.JInternalFrame {
             FrmPedidoLista ventanaLista,
             Pedido pedido) {
         initComponents();
+        
+        lblproducto.setVisible(false);
+        txtProducto.setVisible(false);
         this.servicio = servicio;
         this.ventanaLista = ventanaLista;
         this.pedidoEditar = pedido;
@@ -519,7 +522,7 @@ public class FrmPedidoCRUD extends javax.swing.JInternalFrame {
         jLabel20 = new javax.swing.JLabel();
         btnLimpiar = new javax.swing.JButton();
         btnAgregar = new javax.swing.JButton();
-        jLabel21 = new javax.swing.JLabel();
+        lblproducto = new javax.swing.JLabel();
         spnCantidad = new javax.swing.JSpinner();
         btnBuscar2 = new javax.swing.JButton();
 
@@ -691,10 +694,10 @@ public class FrmPedidoCRUD extends javax.swing.JInternalFrame {
         btnAgregar.addActionListener(this::btnAgregarActionPerformed);
         jPanel3.add(btnAgregar, new org.netbeans.lib.awtextra.AbsoluteConstraints(550, 330, 90, -1));
 
-        jLabel21.setFont(new java.awt.Font("Palatino Linotype", 0, 12)); // NOI18N
-        jLabel21.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel21.setText("Producto:");
-        jPanel3.add(jLabel21, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 330, 60, 30));
+        lblproducto.setFont(new java.awt.Font("Palatino Linotype", 0, 12)); // NOI18N
+        lblproducto.setForeground(new java.awt.Color(255, 255, 255));
+        lblproducto.setText("Producto:");
+        jPanel3.add(lblproducto, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 330, 60, 30));
         jPanel3.add(spnCantidad, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 330, 80, -1));
 
         btnBuscar2.setBackground(new java.awt.Color(62, 66, 75));
@@ -755,54 +758,30 @@ public class FrmPedidoCRUD extends javax.swing.JInternalFrame {
     private javax.swing.JButton btnAgregar;
     private javax.swing.JButton btnBuscar2;
     private javax.swing.JButton btnCerrar;
-    private javax.swing.JButton btnGuardar;
-    private javax.swing.JButton btnGuardar1;
     private javax.swing.JButton btnLimpiar;
     private javax.swing.JButton btnQuitar;
     private javax.swing.JButton btnRegistrar;
     private javax.swing.JComboBox<Cliente> cboCliente;
     private javax.swing.JComboBox<ModalidadEntrega> cboModalidad;
-    private javax.swing.JCheckBox chkActivo;
-    private javax.swing.JCheckBox chkActivo1;
-    private javax.swing.JLabel jLabel10;
-    private javax.swing.JLabel jLabel11;
     private javax.swing.JLabel jLabel12;
     private javax.swing.JLabel jLabel16;
     private javax.swing.JLabel jLabel17;
     private javax.swing.JLabel jLabel18;
     private javax.swing.JLabel jLabel19;
-    private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel20;
-    private javax.swing.JLabel jLabel21;
     private javax.swing.JLabel jLabel22;
     private javax.swing.JLabel jLabel23;
-    private javax.swing.JLabel jLabel3;
-    private javax.swing.JLabel jLabel4;
-    private javax.swing.JLabel jLabel5;
-    private javax.swing.JLabel jLabel6;
-    private javax.swing.JLabel jLabel7;
-    private javax.swing.JLabel jLabel8;
-    private javax.swing.JLabel jLabel9;
-    private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
     private javax.swing.JPanel jPanel4;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
+    private javax.swing.JLabel lblproducto;
     private javax.swing.JSpinner spnCantidad;
     private javax.swing.JTable tblDetalles;
     private javax.swing.JTable tblProductos;
     private javax.swing.JTextField txtBuscar;
     private javax.swing.JTextField txtCostoEntrega;
-    private javax.swing.JTextField txtDescripcion;
-    private javax.swing.JTextField txtDescripcion1;
     private javax.swing.JTextField txtIdPedido;
-    private javax.swing.JTextField txtIdProducto;
-    private javax.swing.JTextField txtIdProducto1;
-    private javax.swing.JTextField txtNombre;
-    private javax.swing.JTextField txtNombre1;
-    private javax.swing.JTextField txtPrecio;
-    private javax.swing.JTextField txtPrecio1;
     private javax.swing.JTextField txtProducto;
     private javax.swing.JTextField txtSubtotal;
     private javax.swing.JTextField txtTotal;
